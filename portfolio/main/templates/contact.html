@@ -1,0 +1,21 @@
+
+
+
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+Contact page
+{% endblock title %}
+{% block extrahead %}
+<link rel="stylesheet" href="{% static 'css/contact.css' %}">
+{% endblock extrahead %}
+
+{% block content %}
+<p>this is my contact page</p>
+{% endblock content %}
+
+{% block extra_js %}
+<script scr="{% static 'js/home.js' %}"></script>
+{% endblock extra_js %}
