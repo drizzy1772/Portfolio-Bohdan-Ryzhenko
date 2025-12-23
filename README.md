@@ -37,11 +37,3 @@ CSS3
 JavaScript
 
 Responsive layout
-
-📁 Project Structure (short overview)
-portfolio/
-│── portfolio/        # Django project settings
-│── main/             # Main app (views, models, templates)
-│── static/           # JS, CSS, images
-│── templates/        # HTML templates
-│── manage.py
